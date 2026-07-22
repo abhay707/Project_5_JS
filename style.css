@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height:100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: lightblue;
+}
+
+.head{
+  padding: 20px;
+  width: 500px;
+  height: 350px;
+  background-color: white;
+}
